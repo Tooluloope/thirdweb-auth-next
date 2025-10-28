@@ -13,6 +13,9 @@ export const client = createThirdwebClient(
 
 console.log("Initialized thirdweb client with ID:", clientId, "and secretKey:", secretKey ? "provided" : "not provided", "token address:", process.env.TOKEN_ADDRESS);
 
+
+// to mint on my contract chain id is 80069 and address is 0x8146F2ad2A94732920530902B3e6455F40e5be47
+
 export const contract = getContract({
   client,
   chain: defineChain(1),

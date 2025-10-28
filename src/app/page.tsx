@@ -71,7 +71,7 @@ const ConnectButtonPage: NextPage = () => {
 
       {isLoading ? <div>Loading events...</div> : (
         <div>
-          <h3>Mint Events:</h3>
+          <h3> Events:</h3>
           {events?.map((event, index) => (
             <div key={index}>
               Token ID: {event.data.toString()} EventName: {event.eventName}
